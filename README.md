@@ -3,6 +3,8 @@
 A lightweight LAN chat application built with Java TCP Socket,
 with AI-assisted message improvement.
 
+![operation](screenshot/operation.png)
+
 ## Features
 
 - LAN chat using TCP Socket
